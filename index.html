@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>Follow Leadz · Matheus Mariath</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="tour.js"></script>
+  <body>
+    <header>
+      <a href="https://github.com/mariathdev">Matheus Mariath</a
+      ><a href="https://github.com/mariathdev/FollowLeadz-Portfolio"
+        >Ver no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <section>
+        <div>
+          <small>Site institucional</small>
+          <h1>Follow Leadz</h1>
+          <p>
+            Desenvolvi o site para apresentar as frentes de trabalho da Follow
+            Leadz e facilitar o agendamento de uma consultoria. A navegação
+            aproxima tráfego, criação e atendimento comercial.
+          </p>
+          <nav aria-label="Telas">
+            <button aria-pressed="true">Início</button
+            ><button aria-pressed="false">Consultoria</button
+            ><button aria-pressed="false">No celular</button>
+          </nav>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Anterior">←</button
+          ><output>01 / 03</output
+          ><button id="next" aria-label="Próxima">→</button>
+        </div>
+      </section>
+      <article aria-live="polite">
+        <figure>
+          <a
+            href="telas/1.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Início"
+            ><img src="telas/1.jpg" alt="Follow Leadz · Início"
+          /></a>
+          <figcaption>
+            O visitante encontra seis áreas da operação comercial em torno da
+            marca. A chamada para consultoria fica ao lado da apresentação.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/2.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Consultoria"
+            ><img src="telas/2.jpg" alt="Follow Leadz · Consultoria"
+          /></a>
+          <figcaption>
+            Deixei a solicitação em uma tela própria, com três campos de contato
+            e espaço opcional para explicar o projeto.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/3.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar No celular"
+            ><img src="telas/3.jpg" alt="Follow Leadz · No celular"
+          /></a>
+          <figcaption>
+            A proposta e o convite para conversar aparecem antes da ilustração,
+            logo na primeira tela.
+          </figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer>
+      Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a>
+    </footer>
+  </body>
+</html>
