@@ -1,8 +1,8 @@
 <h1 align="center">Follow Leadz</h1>
 <p align="center"><strong>Do primeiro clique à conversa comercial.</strong></p>
-<p align="center"><a href="https://mariathdev.github.io/FollowLeadz-Portfolio/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://followleadz.waguri.dev/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Página inicial de Follow Leadz](telas/1.jpg)](https://mariathdev.github.io/FollowLeadz-Portfolio/)
+[![Página inicial de Follow Leadz](telas/1.jpg)](https://followleadz.waguri.dev/)
 
 Desenvolvi o site para apresentar as frentes de trabalho da Follow Leadz e facilitar o agendamento de uma consultoria. A navegação aproxima tráfego, criação e atendimento comercial.
 
@@ -18,7 +18,7 @@ Desenvolvi o site para apresentar as frentes de trabalho da Follow Leadz e facil
 
 ## Como explorar
 
-Abra o [tour](https://mariathdev.github.io/FollowLeadz-Portfolio/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+Abra o [tour](https://followleadz.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
 
 Esta edição de portfólio contém apenas o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
 
