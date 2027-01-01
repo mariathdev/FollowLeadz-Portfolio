@@ -1,8 +1,9 @@
-<h1 align="center">Follow Leadz</h1>
+<h1 align="center"><img src="telas/banner.svg" width="100%" alt="Follow Leadz"></h1>
+
 <p align="center"><strong>Do primeiro clique à conversa comercial.</strong></p>
 <p align="center"><a href="https://followleadz.waguri.dev/">Abrir demonstração</a> · <a href="https://followleadz.com.br/">Site oficial ↗</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Página inicial de Follow Leadz](telas/1.jpg)](https://followleadz.waguri.dev/)
+[![Demonstração interativa de Follow Leadz](telas/demo.jpg)](https://followleadz.waguri.dev/)
 
 Desenvolvi o site para apresentar as frentes de trabalho da Follow Leadz e facilitar o agendamento de uma consultoria. A navegação aproxima tráfego, criação e atendimento comercial.
 
@@ -24,4 +25,4 @@ Use dados fictícios. Os formulários funcionam em modo de demonstração, sem e
 
 O arquivo `index.html` abre a galeria local. Clique em uma captura para entrar na página correspondente da demonstração online.
 
-<p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
+<p align="center"><a href="https://waguri.dev/"><img src="telas/waguri-mark.svg" alt="" width="17" height="19"></a> &nbsp;<sub>Desenvolvido por <a href="https://waguri.dev/">Waguri.dev</a></sub></p>
